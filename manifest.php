@@ -15,8 +15,8 @@ $manifest = array(
 	'acceptable_sugar_flavors' =>
 		  array('CE'),
 	'author' => 'likhobory',
-    'version' => '8.10.2',
-	'published_date' => '2026/11/02',
+    'version' => '8.10.4',
+	'published_date' => '2026/12/22',
       );
 
 $installdefs = array(

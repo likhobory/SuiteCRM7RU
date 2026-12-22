@@ -2474,7 +2474,7 @@ $app_strings = array(
     'LBL_SUITE_POWERED_BY' => 'Powered By SugarCRM',
     'LBL_SUITE_DESC1' => 'SuiteCRM has been written and assembled by <a href="https://suitecrm.com/">SuiteCRM Ltd</a>. The Program is provided AS IS, without warranty. Licensed under AGPLv3.',
     'LBL_SUITE_DESC2' => 'This program is free software; you can redistribute it and/or modify it under the terms of the GNU Affero General Public License version 3 as published by the Free Software Foundation, including the additional permission set forth in the source code header.',
-    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd<. All other company and product names may be trademarks of the respective companies with which they are associated.',
+    'LBL_SUITE_DESC3' => 'SuiteCRM is a trademark of SuiteCRM Ltd. All other company and product names may be trademarks of the respective companies with which they are associated.',
     'LBL_GENERATE_PASSWORD_BUTTON_TITLE' => 'Сменить пароль',
     'LBL_SEND_CONFIRM_OPT_IN_EMAIL' => 'Отправить E-mail для подтверждения подписки',
     'LBL_CONFIRM_OPT_IN_ONLY_FOR_PERSON' => 'Письма для подтверждения подписки могут быть отправлены только Контрагентам/Контактам/Предварительным контактам/Адресатам',
@@ -2513,6 +2513,7 @@ $app_strings = array(
     'LBL_FACTOR_AUTH_DISABLE' => 'Двухфакторная аутентификация отключена',
     'LBL_FACTOR_AUTH_SUCCESS' => 'Двухфакторная аутентификация прошла успешно',
     'LBL_FACTOR_AUTH_FAIL' => 'Двухфакторная аутентификация не удалась. Попробуйте еще раз.',
+	'LBL_FACTOR_AUTH_TOO_MANY_ATTEMPTS' => 'Слишком много попыток ввода кодов. Попробуйте ещё раз немного позже.',
 
     'LBL_VERIFY_2FA' => 'Проверить код',
     'LBL_TWO_FACTOR_AUTH' => 'Двухфакторная аутентификация',
@@ -4513,6 +4514,7 @@ $app_strings['LBL_NO_RECORD_ID_PROVIDED'] = 'Не удалось найти ве
 $app_strings['LBL_DELETE_REVISION_CONFIRM'] = 'Вы действительно хотите удалить эту версию?';
 $app_strings['LBL_DOCUMENT_NOT_FOUND'] = 'Документ не найден.';
 $app_strings['LBL_EMAIL_ATTACHMENT_DOCUMENT_DELETED'] = 'Один или несколько прикрепленных документов были удалены и не могут быть отправлены.';
+$app_strings['LBL_EMAIL_ATTACHMENT_NOT_ACCESSIBLE'] = 'У вас нет доступа к одному или нескольким вложениям, электронное письмо не было отправлено.';
 
 $app_strings['LBL_DISMISS_INVALID_STATUS'] = 'Эту запись нельзя закрыть, она ещё в обработке.';
 $app_strings['LBL_DISMISS_FAILED'] = 'Не удалось закрыть. Попробуйте ещё раз.';

@@ -152,7 +152,9 @@ $mod_strings = array(
     'LBL_OPPORTUNITIES_SUBPANEL_TITLE' => 'Сделки',
     'LBL_CASES_SUBPANEL_TITLE' => 'Обращения',
     'LBL_BUGS_SUBPANEL_TITLE' => 'Ошибки',
-
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Документы',
+    'LBL_LEADS_SUBPANEL_TITLE' => 'Предварит. контакты',
+	
     'LBL_AOS_CONTRACTS' => 'Договоры',
 
     'LBL_REV_LIST_REVISION' => 'Версия',

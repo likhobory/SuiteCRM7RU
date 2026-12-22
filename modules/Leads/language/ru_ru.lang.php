@@ -85,6 +85,7 @@ $mod_strings = array(
     'LBL_DEPARTMENT' => 'Отдел:',
     'LBL_DESCRIPTION' => 'Описание:',
     'LBL_DO_NOT_CALL' => 'Не звонить:',
+    'LBL_DOCUMENTS_SUBPANEL_TITLE' => 'Документы',
     'LBL_DUPLICATE' => 'Дублирующиеся предварительные контакты',
     'LBL_EMAIL_ADDRESS' => 'E-mail:',
     'LBL_EMAIL_OPT_OUT' => 'Не писать на E-mail',

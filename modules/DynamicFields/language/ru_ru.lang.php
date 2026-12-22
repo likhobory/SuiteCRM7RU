@@ -67,6 +67,7 @@ $mod_strings = array(
     'LBL_MULTI_SELECT_LIST' => 'Список',
     'COLUMN_TITLE_PRECISION' => 'Точность',
     'LBL_MODULE' => 'Модуль',
+    'LBL_RELATIONSHIP' => 'Связь',
     'COLUMN_TITLE_MASS_UPDATE' => 'Массовое обновление',
     'COLUMN_TITLE_IMPORTABLE' => 'Импортирование',
     'COLUMN_TITLE_DUPLICATE_MERGE' => 'Поиск / Объединение дубликатов',

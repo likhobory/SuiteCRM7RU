@@ -105,9 +105,9 @@ URL встречи: {MEETING_URL}
 </p>
 <!-- BEGIN: Meeting_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>Принять участие во встрече</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>Участие во встрече пока под вопросом</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>Отклонить встречу</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Принять участие во встрече</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Участие во встрече пока под вопросом</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Отклонить встречу</a>.</p>
 <!-- END: Meeting_Links -->
 <!-- END: Meeting -->
 
@@ -234,9 +234,9 @@ URL встречи: {MEETING_URL}
 </p>
 <!-- BEGIN: Call_Links -->
 <p>---</p>
-<p><a href={ACCEPT_URL}&accept_status=accept>Принять этот звонок</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=tentative>Принятие этого звонка пока под вопросом</a>.</p>
-<p><a href={ACCEPT_URL}&accept_status=decline>Отклонить этот звонок</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=accept&token={ACCEPT_TOKEN_ACCEPT}>Принять этот звонок</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=tentative&token={ACCEPT_TOKEN_TENTATIVE}>Принятие этого звонка пока под вопросом</a>.</p>
+<p><a href={ACCEPT_URL}&accept_status=decline&token={ACCEPT_TOKEN_DECLINE}>Отклонить этот звонок</a>.</p>
 <!-- END: Call_Links -->
 <!-- END: Call -->
 

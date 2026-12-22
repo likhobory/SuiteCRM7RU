@@ -151,6 +151,7 @@ $mod_strings = [
     'LBL_NO_ACCESS' => 'У вас недостаточно прав для выполнения этой операции',
     'LBL_ALREADY_HAS_PERSONAL_ACCOUNT' => 'У этого пользователя уже есть персональная учётная запись календаря.',
     'LBL_ADMIN_ONLY_GROUP_ACCOUNT' => 'Только администраторы могут создавать групповые учётные записи календаря.',
+    'LBL_CALENDAR_USER_OWNERSHIP_REQUIRED' => 'Только администраторы могут создавать или изменять учётные записи календаря для других пользователей.',
 
     // Authentication validation messages
     'LBL_OAUTH_CONNECTION_REQUIRED' => 'Сначала выберите подключение OAuth.',
