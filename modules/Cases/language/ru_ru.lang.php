@@ -110,7 +110,6 @@ $mod_strings = array(
 'LBL_AOP_CASE_ATTACHMENTS' => 'Вложения: ',
 
 'LBL_AOP_CASE_EVENTS' => 'События обращения',
-'LBL_CASE_ATTACHMENTS_DISPLAY' => 'Вложения:',
 'LBL_ADD_CASE_FILE' => 'Добавить файл',
 'LBL_REMOVE_CASE_FILE' => 'Удалить файл',
 'LBL_SELECT_CASE_DOCUMENT' => 'Выбрать документ',
